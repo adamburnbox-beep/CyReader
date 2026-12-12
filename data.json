@@ -1,6 +1,6 @@
 {
  "version": 2,
- "last_updated": 1797020448.3253264,
+ "last_updated": 1797071888.1777787,
  "retention_days": 30,
  "stats": [
   {
@@ -12,10 +12,10 @@
    "error": null,
    "new_count": 1,
    "total_count": 30,
-   "latency_ms": 2165,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1797020448.3253264,
+   "latency_ms": 562,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -25,12 +25,12 @@
    "url": "https://api.msrc.microsoft.com/update-guide/rss",
    "status": "ok",
    "error": null,
-   "new_count": 0,
+   "new_count": 3,
    "total_count": 50,
-   "latency_ms": 3392,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1796961446.2193184,
+   "latency_ms": 2194,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -40,12 +40,12 @@
    "url": "https://security.paloaltonetworks.com/rss.xml",
    "status": "ok",
    "error": null,
-   "new_count": 0,
+   "new_count": 8,
    "total_count": 25,
-   "latency_ms": 256,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1796856782.7828517,
+   "latency_ms": 317,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -57,10 +57,10 @@
    "error": null,
    "new_count": 37,
    "total_count": 50,
-   "latency_ms": 631,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1797020448.3253264,
+   "latency_ms": 641,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -72,10 +72,10 @@
    "error": null,
    "new_count": 31,
    "total_count": 50,
-   "latency_ms": 963,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1797020448.3253264,
+   "latency_ms": 241,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -87,10 +87,10 @@
    "error": null,
    "new_count": 18,
    "total_count": 19,
-   "latency_ms": 419,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1797020448.3253264,
+   "latency_ms": 156,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -100,11 +100,11 @@
    "url": "https://ubuntu.com/security/notices/rss.xml",
    "status": "ok",
    "error": null,
-   "new_count": 1,
+   "new_count": 0,
    "total_count": 10,
-   "latency_ms": 716,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
+   "latency_ms": 820,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
    "last_new": 1797020448.3253264,
    "failures": 0
   },
@@ -113,15 +113,15 @@
    "vendor": "Google",
    "category": "Vendor",
    "url": "https://chromereleases.googleblog.com/feeds/posts/default",
-   "status": "ok",
-   "error": null,
+   "status": "error",
+   "error": "HTTP Error 429: Too Many Requests",
    "new_count": 0,
-   "total_count": 8,
-   "latency_ms": 2780,
-   "last_checked": 1797020448.3253264,
+   "total_count": 0,
+   "latency_ms": 10468,
+   "last_checked": 1797071888.1777787,
    "last_success": 1797020448.3253264,
    "last_new": 1796856782.7828517,
-   "failures": 0
+   "failures": 1
   },
   {
    "source": "Zero Day Initiative",
@@ -130,11 +130,11 @@
    "url": "https://www.zerodayinitiative.com/rss/published/",
    "status": "ok",
    "error": null,
-   "new_count": 1,
+   "new_count": 0,
    "total_count": 50,
-   "latency_ms": 2279,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
+   "latency_ms": 2092,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
    "last_new": 1797020448.3253264,
    "failures": 0
   },
@@ -147,10 +147,10 @@
    "error": null,
    "new_count": 25,
    "total_count": 25,
-   "latency_ms": 533,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1797020448.3253264,
+   "latency_ms": 285,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -162,10 +162,10 @@
    "error": null,
    "new_count": 5,
    "total_count": 10,
-   "latency_ms": 980,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1797020448.3253264,
+   "latency_ms": 288,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -177,10 +177,10 @@
    "error": null,
    "new_count": 12,
    "total_count": 30,
-   "latency_ms": 1621,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1797020448.3253264,
+   "latency_ms": 463,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -192,10 +192,10 @@
    "error": null,
    "new_count": 10,
    "total_count": 10,
-   "latency_ms": 611,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
-   "last_new": 1797020448.3253264,
+   "latency_ms": 161,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
+   "last_new": 1797071888.1777787,
    "failures": 0
   },
   {
@@ -206,15 +206,536 @@
    "status": "ok",
    "error": null,
    "new_count": 0,
-   "total_count": 1825,
+   "total_count": 1826,
    "latency_ms": 0,
-   "last_checked": 1797020448.3253264,
-   "last_success": 1797020448.3253264,
+   "last_checked": 1797071888.1777787,
+   "last_success": 1797071888.1777787,
    "last_new": null,
    "failures": 0
   }
  ],
  "articles": [
+  {
+   "id": "26cf20f34af08dd8",
+   "title": "CVE-2026-150288 - Imou LC-TA4D RTSP OPTIONS Header allocation of resources",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150288",
+   "summary": "CVE ID : CVE-2026-150288 Published : Dec. 12, 2026, 10:19 a.m. | 16 minutes ago Description : A flaw has been found in Imou LC-TA4D 3.010.0000000.1.R.250704. This affects an unknown part of the component RTSP OPTIONS Header Handler. This manipulation causes allocation of resources. The attack is possible to be carried out remotely. The exploit has been published and may be used. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797070744,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150288"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "494a4d6656da6cf2",
+   "title": "CVE-2025-8387 - Zombify <= 1.7.5 - Unauthenticated Arbitrary File Upload",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2025-8387",
+   "summary": "CVE ID : CVE-2025-8387 Published : Dec. 12, 2026, 10:19 a.m. | 16 minutes ago Description : The Zombify plugin for WordPress is vulnerable to arbitrary file uploads due to missing file type validation in the zf_createFileFromChunks function in all versions up to, and including, 1.7.5. This makes it possible for unauthenticated attackers to upload arbitrary files on the affected site's server which may make remote code execution possible. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797070740,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2025-8387"
+   ],
+   "tags": [
+    "rce",
+    "auth-bypass"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "5f961425a3afc9ed",
+   "title": "CVE-2026-150287 - Imou LC-TA4D RTSP OPTIONS Header resource consumption",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150287",
+   "summary": "CVE ID : CVE-2026-150287 Published : Dec. 12, 2026, 7:17 a.m. | 3 hours, 18 minutes ago Description : A vulnerability was detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this issue is some unknown functionality of the component RTSP OPTIONS Header Handler. The manipulation results in resource consumption. The attack can be executed remotely. The exploit is now public and may be used. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797059863,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150287"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "87ff16c8d4d6c2cb",
+   "title": "CVE-2026-148824 - AliNext <= 3.7.6 - Unauthenticated Local File Inclusion via 'controller' Parameter",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-148824",
+   "summary": "CVE ID : CVE-2026-148824 Published : Dec. 12, 2026, 4:17 a.m. | 6 hours, 18 minutes ago Description : The AliNext – AliExpress Dropshipping Plugin for WooCommerce plugin for WordPress is vulnerable to Local File Inclusion in all versions up to, and including, 3.7.6 via the 'controller' parameter parameter. This makes it possible for unauthenticated attackers to include and execute arbitrary .php files on the server, allowing the execution of any PHP code in those files. This can be used to bypass access controls, obtain sensitive data, or achieve code execution in cases where .php file types c...",
+   "timestamp": 1797049049,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-148824"
+   ],
+   "tags": [
+    "auth-bypass"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "26a2f61fda5f3bfa",
+   "title": "CVE-2026-150516 - Hacdias WebDAV 5.14.2 before 5.15.1 Authorization Bypass via Path Rule Shadowing",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150516",
+   "summary": "CVE ID : CVE-2026-150516 Published : Dec. 12, 2026, 1:17 a.m. | 9 hours, 18 minutes ago Description : Hacdias WebDAV 5.14.2 before 5.15.1 contains an incorrect authorization vulnerability in UserPermissions.allowedAt in lib/permissions.go that applies broader path rules to bare collection requests. Attackers can MOVE, COPY, DELETE, or PROPFIND a denied collection like /data/secret using permissions of a broader /data/ rule, reading or deleting protected files, unauthenticated when no users block exists. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected produc...",
+   "timestamp": 1797038232,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150516"
+   ],
+   "tags": [
+    "auth-bypass"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "0adc0872e39b081d",
+   "title": "CVE-2026-150515 - Hacdias WebDAV before 5.14.2 Authorization Bypass via Dot Segments",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150515",
+   "summary": "CVE ID : CVE-2026-150515 Published : Dec. 12, 2026, 1:17 a.m. | 9 hours, 18 minutes ago Description : Hacdias WebDAV before 5.14.2 contains an authorization bypass vulnerability that allows users to evade path rules because newRequest and Rule.Matches evaluate unresolved request paths. Attackers can send dot-segment paths like /public/%2e%2e/secret/ or bare collection names to read, write, move, list, or delete denied files. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797038232,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150515"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "95dc9504debc0e58",
+   "title": "CVE-2026-150514 - Wollomatic socket-proxy 1.8.0 before 1.13.0 Bind Mount Restriction Bypass via -allowbindmountfrom",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150514",
+   "summary": "CVE ID : CVE-2026-150514 Published : Dec. 12, 2026, 1:17 a.m. | 9 hours, 18 minutes ago Description : Wollomatic socket-proxy 1.8.0 before 1.13.0 contains an incorrect authorization vulnerability that allows permitted clients to bypass the -allowbindmountfrom restriction because checkBindMountRestrictions inspects only versioned Docker API paths. Attackers can send unversioned POST /containers/create requests, bind-backed named volumes, VolumesFrom, or unparseable JSON bodies to mount host directories and read or modify host files. Severity: 9.6 | CRITICAL Visit the link for more details, such...",
+   "timestamp": 1797038232,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150514"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "5fcbdd0f5b3dfe7b",
+   "title": "CVE-2026-150513 - Luzifer nginx-sso before 0.27.8 Incorrect Authorization via ACL Group Deny Ordering",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150513",
+   "summary": "CVE ID : CVE-2026-150513 Published : Dec. 12, 2026, 1:17 a.m. | 9 hours, 18 minutes ago Description : Luzifer nginx-sso before 0.27.8 contains an incorrect authorization vulnerability that allows authenticated users to bypass ACL group deny rules depending on group ordering. Because checkAccess in acl.go returns on the first matching group, users in both allowed and denied groups can access backends meant to be protected from them. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797038231,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150513"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "95bbeb7f7ac28755",
+   "title": "CVE-2026-150511 - Wiki.js 3.0.0 before 3.3.1 RCE via Git Storage Symlink Following",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150511",
+   "summary": "CVE ID : CVE-2026-150511 Published : Dec. 12, 2026, 1:17 a.m. | 9 hours, 18 minutes ago Description : Wiki.js 3.0.0 before 3.3.1 contains a link following vulnerability in the Git storage module that allows attackers with repository write access to write files inside the .git directory. Attackers can commit a symlink pointing to ../.git and trigger an asset write that overwrites .git/config with a core.fsmonitor command, executing commands as the Wiki.js process. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797038231,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150511"
+   ],
+   "tags": [
+    "rce"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "8800cb92ce525210",
+   "title": "CVE-2026-150505 - Cockpit CMS before 2.14.2 Unrestricted File Upload via Assets Extension Blocklist",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150505",
+   "summary": "CVE ID : CVE-2026-150505 Published : Dec. 12, 2026, 1:17 a.m. | 9 hours, 18 minutes ago Description : Cockpit CMS before 2.14.2 contains an unrestricted file upload vulnerability in modules/Assets/bootstrap.php that allows users with assets/upload permission to store executable PHP files. Attackers can upload a GIF89a-prefixed web shell with php3, php5, php7, php8 or pht extensions to storage/uploads and request it to execute code as the web server user. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797038230,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150505"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "874dffc897383044",
+   "title": "CVE-2026-150504 - Wizarr 2025.7.5 before 2026.12.0 Authentication Bypass via /complete-2fa Passkey",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150504",
+   "summary": "CVE ID : CVE-2026-150504 Published : Dec. 12, 2026, 1:17 a.m. | 9 hours, 18 minutes ago Description : Wizarr 2025.7.5 before 2026.12.0 contains an authentication bypass vulnerability that allows attackers knowing an admin password to skip the passkey second factor via /complete-2fa. Attackers can submit the password to /login then POST directly to /complete-2fa to obtain an admin session controlling invitations, media server users, and stored credentials. Severity: 9.2 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797038230,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150504"
+   ],
+   "tags": [
+    "auth-bypass"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "9217558e754bc5b3",
+   "title": "CVE-2026-150139 - Gstreamer1-plugins-good: gstreamer1-plugins-good: integer overflow leading to an out-of-bounds write in the iir equalizer plugins",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150139",
+   "summary": "CVE ID : CVE-2026-150139 Published : Dec. 12, 2026, 1:17 a.m. | 9 hours, 18 minutes ago Description : An integer overflow flaw was found in GStreamer's IIR equalizer plugins (gst-plugins-good before 1.28.10). Processing audio with an extremely large number of channels leads to an out-of-bounds write that can crash an application or potentially allow arbitrary code execution. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
+   "timestamp": 1797038230,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150139"
+   ],
+   "tags": [
+    "rce"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "2e21e0f8a87180c5",
+   "title": "CVE-2026-150496 - Openshift-lightspeed/lightspeed-rhel9-operator: openshift-lightspeed/lightspeed-agentic-rhel9-operator: lightspeed-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150496",
+   "summary": "CVE ID : CVE-2026-150496 Published : Dec. 12, 2026, 12:17 a.m. | 10 hours, 17 minutes ago Description : Source review identified potential privilege escalation through the AgenticRun API bundled with Lightspeed Operator. Its schema permits Secret references, skills images and MCP endpoints that may be processed using a privileged agentic controller identity. If the external controller accepts tenant resources without proper authorization, these inputs could expose credentials or grant broader execution authority. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affec...",
+   "timestamp": 1797034674,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150496"
+   ],
+   "tags": [
+    "priv-esc"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "f735cf781f1b37e8",
+   "title": "CVE-2026-150494 - Rhoai/odh-rhel9-operator: rhods-operator: potential privilege escalation due to olmv0 rbac role aggregation",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150494",
+   "summary": "CVE ID : CVE-2026-150494 Published : Dec. 12, 2026, 12:17 a.m. | 10 hours, 17 minutes ago Description : Source review identified potential unauthorized OAuthClient lifecycle operations in the reviewed RHODS/OpenDataHub Operator. An annotated Secret in a tenant namespace can cause its SecretGenerator to create an OAuthClient with tenant-controlled redirect behavior or delete a selected client. A namespace user may thereby influence cluster-wide authentication configuration through an ordinary Secret. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products,...",
+   "timestamp": 1797034673,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150494"
+   ],
+   "tags": [
+    "priv-esc"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "770ff4cd3f6860d6",
+   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
+   "summary": "",
+   "timestamp": 1797032700,
+   "source": "Palo Alto Networks",
+   "vendor": "Palo Alto",
+   "category": "Vendor",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-0342"
+   ],
+   "tags": [
+    "exploited"
+   ],
+   "first_seen": 1796856782.7828517,
+   "epss": null,
+   "kev": true,
+   "kev_due": "2026-12-24"
+  },
+  {
+   "id": "fa94d3f75ba7d2e5",
+   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
+   "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
+   "summary": "",
+   "timestamp": 1797032700,
+   "source": "Palo Alto Networks",
+   "vendor": "Palo Alto",
+   "category": "Vendor",
+   "severity": "medium",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-0343"
+   ],
+   "tags": [
+    "rce"
+   ],
+   "first_seen": 1796856782.7828517,
+   "epss": null,
+   "kev": false
+  },
+  {
+   "id": "608e113d6ae01b8f",
+   "title": "CVE-2026-63488 - OpenAM: Pre-authentication LDAP injection (certificate authentication)",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-63488",
+   "summary": "CVE ID : CVE-2026-63488 Published : Dec. 11, 2026, 11:17 p.m. | 11 hours, 17 minutes ago Description : Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, certificate authentication passes client-certificate Subject DN attribute values, including CN and UID, to AMCertStore.setSearchFilter, which concatenates the values into LDAP search filters without RFC 4515 escaping. An attacker able to present a client certificate containing LDAP filter metacharacters can alter the filter before authentication completes, notably in portal-gateway certificate authentication. T...",
+   "timestamp": 1797031075,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-63488"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "8c76e53e38714218",
+   "title": "CVE-2026-62261 - OpenAM: Groovy script sandbox escape leads to authenticated RCE",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-62261",
+   "summary": "CVE ID : CVE-2026-62261 Published : Dec. 11, 2026, 11:17 p.m. | 11 hours, 17 minutes ago Description : Open Access Management (OpenAM) is an access management solution. Prior to 16.1.2, server-side Groovy script compilation permits compile-time transformations such as @groovy.transform.ASTTest and @Grab to execute arbitrary code before the runtime-only org.kohsuke.groovy.sandbox controls apply. CompilerConfiguration lacks a SecureASTCustomizer and does not reject these transformations. An authenticated user with script validation or creation rights in any realm, including a delegated realm adm...",
+   "timestamp": 1797031073,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-62261"
+   ],
+   "tags": [
+    "rce"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "2c6c3d292ed9dde6",
+   "title": "CVE-2026-150286 - Imou LC-TA4D RTSP OPTION Request resource consumption",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150286",
+   "summary": "CVE ID : CVE-2026-150286 Published : Dec. 11, 2026, 11:17 p.m. | 11 hours, 18 minutes ago Description : A security vulnerability has been detected in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected by this vulnerability is an unknown functionality of the component RTSP OPTION Request Handler. The manipulation leads to resource consumption. Remote exploitation of the attack is possible. The exploit has been disclosed publicly and may be used. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS de...",
+   "timestamp": 1797031070,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150286"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "4461ac544aa38858",
+   "title": "CVE-2026-150285 - Imou LC-TA4D RTSP Request Header resource consumption",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-150285",
+   "summary": "CVE ID : CVE-2026-150285 Published : Dec. 11, 2026, 11:17 p.m. | 11 hours, 18 minutes ago Description : A weakness has been identified in Imou LC-TA4D 3.010.0000000.1.R.250704. Affected is an unknown function of the component RTSP Request Header Handler. Executing a manipulation can lead to resource consumption. The attack may be launched remotely. The exploit has been made available to the public and could be used for attacks. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 8.7 | HIGH Visit the link for more details, such as CVSS details, affecte...",
+   "timestamp": 1797031070,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-150285"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "16dd3de33e431722",
+   "title": "CVE-2026-102348 - NextCRM: Server-Side Request Forgery (SSRF) in nextcrm-app",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-102348",
+   "summary": "CVE ID : CVE-2026-102348 Published : Dec. 11, 2026, 11:17 p.m. | 11 hours, 18 minutes ago Description : NextCRM is open-source customer relationship management (CRM) software. Prior to 0.18.0, the /api/invoice/rossum/get-rossum-embedded-url POST endpoint insufficiently validates the rossum_annotation_url request parameter before using the supplied URL for a backend HTTP request. An authenticated attacker, including a low-privileged user, can direct that request to an external or internal destination. When a valid Rossum integration token is available, the application automatically attaches the...",
+   "timestamp": 1797031068,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-102348"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "8123c8dda76a40c4",
+   "title": "CVE-2026-97386 - AbstractIntegratedModule: Pickle loads Security Vulnerability in the P2P Layer",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-97386",
+   "summary": "CVE ID : CVE-2026-97386 Published : Dec. 11, 2026, 10:18 p.m. | 12 hours, 17 minutes ago Description : AbstractIntegratedModule is a framework for building stateful continual-learning machine learning models optimized for edge devices. From 0.1.0 until 0.8.2, the AbstractIntegratedModule P2P socket receive path calls pickle.loads on untrusted peer data before _verify_signature checks the message signature. An attacker able to reach the socket can supply crafted pickle data that executes arbitrary code before signature verification occurs. Message-signature authentication therefore cannot prote...",
+   "timestamp": 1797027505,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-97386"
+   ],
+   "tags": [
+    "rce"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "6c796b0e8b0d06ab",
+   "title": "CVE-2026-97382 - e107: Pre-authentication SQL injection in news.php item action via crafted item id",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-97382",
+   "summary": "CVE ID : CVE-2026-97382 Published : Dec. 11, 2026, 10:18 p.m. | 12 hours, 17 minutes ago Description : e107 is a content management system (CMS). From 2.0.0 until 2.3.8, the item action in e107_plugins/news/news.php permits unauthenticated SQL injection through a public news item's identifier. The action computes an integer form of the identifier but interpolates the raw $this->subAction value into an unquoted n.news_id condition instead. The e107::getParser()->filter() HTML-entity sanitizer does not protect this numeric SQL context, allowing boolean- or time-based expressions to change the da...",
+   "timestamp": 1797027505,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-97382"
+   ],
+   "tags": [
+    "auth-bypass"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "4f51b887f7c25593",
+   "title": "CVE-2026-86037 - Receipt Wrangler: Unauthenticated Arbitrary File Write to RCE via Email-Attachment Filename Path Traversal",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86037",
+   "summary": "CVE ID : CVE-2026-86037 Published : Dec. 11, 2026, 10:18 p.m. | 12 hours, 17 minutes ago Description : Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, IMAP attachment handling in api/imap-client/imap_client.py uses the raw MIME Content-Disposition filename in os.path.join without restricting the result to the temporary directory. When an administrator has enabled email integration for a group, an unauthenticated sender able to email the monitored inbox can supply relative traversal components or an absolute attachment path and cause attacker-controlled attachment byte...",
+   "timestamp": 1797027504,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-86037"
+   ],
+   "tags": [
+    "rce",
+    "auth-bypass"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "84fde48b637c107b",
+   "title": "CVE-2026-86021 - Receipt Wrangler: Arbitrary Directory Creation and Recursive Deletion via Unsanitized Group `name`",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-86021",
+   "summary": "CVE ID : CVE-2026-86021 Published : Dec. 11, 2026, 10:18 p.m. | 12 hours, 17 minutes ago Description : Receipt Wrangler is an application for managing receipts. Prior to 7.1.0, POST /api/group/ accepts an unsanitized group name that internal/utils/files.go incorporates into a storage path using filepath.Join. Relative traversal components can move the group directory outside the data directory. Any authenticated account with app.groups.create, granted to the default Legacy User role, can create directories and cause group receipt image or PDF uploads to be written outside the intended storage...",
+   "timestamp": 1797027504,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-86021"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "d2d7bf48d22a1b5d",
+   "title": "CVE-2026-77279 - OpenDJ Unauthenticated SSRF, local file fetch and unbounded-read DoS in DSML gateway via xsd:anyURI value",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-77279",
+   "summary": "CVE ID : CVE-2026-77279 Published : Dec. 11, 2026, 10:18 p.m. | 12 hours, 17 minutes ago Description : OpenDJ is an LDAPv3 compliant directory service. Prior to 5.1.2, the DSMLv2 SOAP gateway, opendj-dsml-servlet, dereferences attacker-supplied xsd:anyURI values server-side without a scheme allowlist, egress filtering or a size cap, and is reachable without authentication by default. A remote unauthenticated attacker can submit a DSML add or modify request containing a URI that causes server-side requests to internal services and cloud metadata endpoints. The same dereferencing operation permi...",
+   "timestamp": 1797027504,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-77279"
+   ],
+   "tags": [
+    "auth-bypass"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "af79ed2a27e85aed",
+   "title": "CVE-2026-63347 - suricata-update: rule archive path traversal allows arbitrary file write",
+   "link": "https://cvefeed.io/vuln/detail/CVE-2026-63347",
+   "summary": "CVE ID : CVE-2026-63347 Published : Dec. 11, 2026, 10:18 p.m. | 12 hours, 17 minutes ago Description : Suricata-Update is a tool for updating Suricata rules. Prior to 1.3.8, embedded-file handling for downloaded tar and zip rule archives does not confine destination paths for files referenced by rule keywords such as lua, filemd5, filesha1 and filesha256. A malicious rule archive can reference members containing parent-directory traversal components and cause attacker-controlled files to be written outside the configured rules directory with the updater's filesystem privileges. Root-running de...",
+   "timestamp": 1797027503,
+   "source": "CVE Feed.io (High+)",
+   "vendor": "CVEFeed.io",
+   "category": "CVE",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-63347"
+   ],
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
   {
    "id": "cc31b05e4a724584",
    "title": "CVE-2026-150301 - Hono 4.8.0 before 4.13.23 TrieRouter Prototype Pollution via __proto__ Method",
@@ -693,49 +1214,65 @@
     "rce"
    ],
    "first_seen": 1797020448.3253264,
+   "epss": null,
    "kev": false
   },
   {
-   "id": "770ff4cd3f6860d6",
-   "title": "CVE-2026-0342 PAN-OS: Improper Signature Validation Vulnerability (Severity: HIGH)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0342",
-   "summary": "",
-   "timestamp": 1797010200,
-   "source": "Palo Alto Networks",
-   "vendor": "Palo Alto",
+   "id": "9971c216f0844e33",
+   "title": "CVE-2026-122187 Microsoft QUIC Spoofing Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-122187",
+   "summary": "Affected software updated with new package information.",
+   "timestamp": 1797004800,
+   "source": "Microsoft MSRC",
+   "vendor": "Microsoft",
    "category": "Vendor",
-   "severity": "high",
+   "severity": "info",
    "cvss": null,
    "cves": [
-    "CVE-2026-0342"
+    "CVE-2026-122187"
    ],
-   "tags": [
-    "exploited"
-   ],
-   "first_seen": 1796856782.7828517,
-   "epss": null,
-   "kev": true,
-   "kev_due": "2026-12-24"
+   "tags": [],
+   "first_seen": 1797071888.1777787,
+   "kev": false
   },
   {
-   "id": "fa94d3f75ba7d2e5",
-   "title": "CVE-2026-0343 PAN-OS: Authenticated Remote Code Execution (RCE) (Severity: MEDIUM)",
-   "link": "https://security.paloaltonetworks.com/CVE-2026-0343",
-   "summary": "",
-   "timestamp": 1797010200,
-   "source": "Palo Alto Networks",
-   "vendor": "Palo Alto",
+   "id": "e5b1d3878f59d5e5",
+   "title": "CVE-2026-125590 Azure CLI Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-125590",
+   "summary": "Corrected security updates table. This is an informational change only.",
+   "timestamp": 1797004800,
+   "source": "Microsoft MSRC",
+   "vendor": "Microsoft",
    "category": "Vendor",
-   "severity": "medium",
+   "severity": "info",
    "cvss": null,
    "cves": [
-    "CVE-2026-0343"
+    "CVE-2026-125590"
    ],
    "tags": [
     "rce"
    ],
-   "first_seen": 1796856782.7828517,
-   "epss": null,
+   "first_seen": 1797071888.1777787,
+   "kev": false
+  },
+  {
+   "id": "377bf5d26cd5d606",
+   "title": "CVE-2026-126522 Azure CLI Remote Code Execution Vulnerability",
+   "link": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-126522",
+   "summary": "Corrected security updates table. This is an informational change only.",
+   "timestamp": 1797004800,
+   "source": "Microsoft MSRC",
+   "vendor": "Microsoft",
+   "category": "Vendor",
+   "severity": "info",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-126522"
+   ],
+   "tags": [
+    "rce"
+   ],
+   "first_seen": 1797071888.1777787,
    "kev": false
   },
   {
@@ -752,7 +1289,29 @@
    "cves": [],
    "tags": [],
    "first_seen": 1797020448.3253264,
+   "epss": null,
    "kev": false
+  },
+  {
+   "id": "ba3f53ba5ba504f6",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cyber actors and poses significant risks to the federal enterprise. Binding Operational Directive (BOD) 26-04: Prioritizing Security Updates Based on Risk establishes vulnerability management requirements for Federal Civilian Executive Branch (FCEB) agencies. BOD 26-04 reinforces the importance of the KEV Catalog and req...",
+   "timestamp": 1796990400,
+   "source": "CISA Advisories",
+   "vendor": "CISA",
+   "category": "Government",
+   "severity": "high",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "tags": [
+    "exploited"
+   ],
+   "first_seen": 1797071888.1777787,
+   "kev": true,
+   "kev_due": "2026-12-14"
   },
   {
    "id": "4b6f1cc6802d80ba",
@@ -791,6 +1350,7 @@
     "rce"
    ],
    "first_seen": 1797020448.3253264,
+   "epss": null,
    "kev": false
   },
   {
@@ -1155,6 +1715,27 @@
    "tags": [],
    "first_seen": 1796961446.2193184,
    "kev": false
+  },
+  {
+   "id": "2e5373a17546229d",
+   "title": "CVE-2026-140097 - Vite Vite: Vite Improper Encoding or Escaping of Output Vulnerability",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-140097",
+   "summary": "Vite contains an improper encoding or escaping of output vulnerability that allows an unauthenticated remote attacker to inject code through crafted module identifiers. Successful exploitation can result in arbitrary code execution. Required action: Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavai...",
+   "timestamp": 1796947200,
+   "source": "CISA KEV Catalog",
+   "vendor": "CISA",
+   "category": "Government",
+   "severity": "critical",
+   "cvss": null,
+   "cves": [
+    "CVE-2026-140097"
+   ],
+   "tags": [
+    "exploited"
+   ],
+   "kev_due": "2026-12-14",
+   "first_seen": 1797071888.1777787,
+   "kev": true
   },
   {
    "id": "cc979be0d70daa74",
@@ -2272,6 +2853,7 @@
     "auth-bypass"
    ],
    "first_seen": 1797020448.3253264,
+   "epss": null,
    "kev": true,
    "kev_due": "2026-12-13"
   },
@@ -18424,10 +19006,12 @@
    ],
    "tags": [
     "rce",
-    "auth-bypass"
+    "auth-bypass",
+    "exploited"
    ],
    "first_seen": 1796095830.7657495,
-   "kev": false
+   "kev": true,
+   "kev_due": "2026-12-14"
   },
   {
    "id": "0eb8c579b67aa4bc",
@@ -69189,928 +69773,6 @@
    "epss": null,
    "kev": true,
    "kev_due": "2026-11-10"
-  },
-  {
-   "id": "431c892f74fced73",
-   "title": "CVE-2026-12591 - Privilege Escalation",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-12591",
-   "summary": "CVE ID : CVE-2026-12591 Published : Nov. 12, 2026, 6:55 a.m. | 29 minutes ago Description : Zohocorp ManageEngine M365 Manager Plus versions below 4818 is affected by an authenticated technician may exploit insufficient permission validation in the delegated administration interface to escalate privileges beyond their intended scope, which could result in remote code execution during administrative processing. Severity: 9.9 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794466531,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-12591"
-   ],
-   "tags": [
-    "rce",
-    "priv-esc"
-   ],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "dfeb84b3e2437e88",
-   "title": "CVE-2026-12507 - Authenticated remote code execution",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-12507",
-   "summary": "CVE ID : CVE-2026-12507 Published : Nov. 12, 2026, 6:48 a.m. | 36 minutes ago Description : Zohocorp ManageEngine AssetExplorer versions below 7860, ServiceDesk Plus versions below 15290, ServiceDesk Plus MSP versions below 15150, and SupportCenter Plus versions below 15150 are affected by a authenticated remote code execution vulnerability in the Reports module. An authenticated user with the Create Query Reports permission could exploit specially crafted database queries to execute arbitrary commands on the underlying server. Severity: 9.1 | CRITICAL Visit the link for more details, such as...",
-   "timestamp": 1794466134,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-12507"
-   ],
-   "tags": [
-    "rce"
-   ],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "ecea1657967001f9",
-   "title": "CVE-2026-8331 - TimePictra ermote code execution via file upload",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-8331",
-   "summary": "CVE ID : CVE-2026-8331 Published : Nov. 12, 2026, 6:21 a.m. | 1 hour, 4 minutes ago Description : An unrestricted upload of files with dangerous type vulnerability in the Microchip TimePictra platform allows functionality not properly constrained by access control lists, potentially resulting in remote code execution. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794464464,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-8331"
-   ],
-   "tags": [
-    "rce"
-   ],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "1e303fc48fc774dc",
-   "title": "CVE-2026-8332 - TimePictra root password hardcoded in installation files",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-8332",
-   "summary": "CVE ID : CVE-2026-8332 Published : Nov. 12, 2026, 6:19 a.m. | 1 hour, 5 minutes ago Description : A vulnerability in Microchip TimePictra. This issue affects TimePictra: before 12.0. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794464389,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-8332"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "ec3591c032723626",
-   "title": "CVE-2026-8333 - TimePictra Stored Cross-site Scripting",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-8333",
-   "summary": "CVE ID : CVE-2026-8333 Published : Nov. 12, 2026, 6:18 a.m. | 1 hour, 6 minutes ago Description : A vulnerability in Microchip TimePictra. This issue affects TimePictra: before 12.0. Severity: 9.4 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794464309,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-8333"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "bd74d67d7f056090",
-   "title": "CVE-2026-101107 - SoftBank Air Terminal OS Command Injection",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-101107",
-   "summary": "CVE ID : CVE-2026-101107 Published : Nov. 12, 2026, 6:17 a.m. | 1 hour, 8 minutes ago Description : An OS command Injection issue exists in Air Terminal 6 provided by SoftBank Corp. Arbitrary commands may be executed with the root privilege by a user who can log in to the web management console of the affected product. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794464230,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-101107"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "8b632c1a2f93cbd6",
-   "title": "CVE-2026-85101 - Synology DiskStation Manager rsync Authentication Bypass Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-85101",
-   "summary": "CVE ID : CVE-2026-85101 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 7 minutes ago Description : An authentication bypass using an alternate path or channel vulnerability in the rsync in Synology DiskStation Manager (DSM) before 7.2.1-69057-13, 7.2.2-72806-10, 7.3.2-86009-5, and 7.4.1-90080-1 allows remote attackers to read specific files, write arbitrary files, and conduct limited denial-of-service attacks. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794457041,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-85101"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "4e7b7f2933915e9c",
-   "title": "CVE-2026-81584 - Synology DiskStation Manager SQL Injection Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-81584",
-   "summary": "CVE ID : CVE-2026-81584 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 7 minutes ago Description : An improper neutralization of special elements used in an SQL command vulnerability in the User API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers with control over a compromised LDAP or Active Directory server to read or write arbitrary files and conduct denial-of-service attacks. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794457041,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-81584"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "e8bc6d71a746e88a",
-   "title": "CVE-2026-76954 - Synology DiskStation Manager Auth API SQL Injection",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-76954",
-   "summary": "CVE ID : CVE-2026-76954 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 7 minutes ago Description : An improper neutralization of special elements used in an SQL command vulnerability in the Auth API in Synology DiskStation Manager (DSM) before 7.2.1-69057-13, 7.2.2-72806-10, 7.3.2-86009-5, and 7.4.1-90080-1 allows remote attackers to read or write arbitrary files and conduct denial-of-service attacks. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794457040,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-76954"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "71818b9f5198dc0a",
-   "title": "CVE-2026-74857 - Synology DiskStation Manager Auth API Authentication Bypass Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-74857",
-   "summary": "CVE ID : CVE-2026-74857 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 7 minutes ago Description : A missing critical step in authentication vulnerability in the Auth API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794457040,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-74857"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "85b2739164b37579",
-   "title": "CVE-2026-19048 - Synology DiskStation Manager Improper Link Resolution Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-19048",
-   "summary": "CVE ID : CVE-2026-19048 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 7 minutes ago Description : An improper link resolution before file access vulnerability in the thumb in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to write arbitrary files and conduct denial-of-service attacks. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794457039,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-19048"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "dd7eb6782c2b694b",
-   "title": "CVE-2026-18792 - Synology DiskStation Manager Sharing API Path Traversal",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18792",
-   "summary": "CVE ID : CVE-2026-18792 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 7 minutes ago Description : An improper limitation of a pathname to a restricted directory vulnerability in the Sharing API in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794457039,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-18792"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "b977158b7a9627c2",
-   "title": "CVE-2026-18596 - Synology DiskStation Manager Authentication Bypass via Alternate Path or Channel",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-18596",
-   "summary": "CVE ID : CVE-2026-18596 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 7 minutes ago Description : An authentication bypass using an alternate path or channel vulnerability in the OTP in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote attackers with valid user credentials to read or write arbitrary files and conduct denial-of-service attacks. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794457038,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-18596"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "609a367ea5a64b7e",
-   "title": "CVE-2026-13672 - Synology DiskStation Manager SSOAuth Authorization Bypass",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-13672",
-   "summary": "CVE ID : CVE-2026-13672 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 8 minutes ago Description : An authorization bypass through user-controlled key vulnerability in the SSOAuth in Synology DiskStation Manager (DSM) before 7.3.2-86009-5 and 7.4.1-90080-1 allows remote authenticated users to read or write arbitrary files and conduct denial-of-service attacks. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794457038,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-13672"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "cebbeb5c27c8b5f6",
-   "title": "CVE-2026-111433 - iSulad Symbolic Link Following Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-111433",
-   "summary": "CVE ID : CVE-2026-111433 Published : Nov. 12, 2026, 4:17 a.m. | 3 hours, 8 minutes ago Description : UNIX symbolic link (symlink) following vulnerability in openEuler iSulad on Linux. This vulnerability is associated with program file src/daemon/modules/spec/specs_mount.c. This issue affects iSulad: through 2.1.6. If an attacker can get the victim or the platform to run their crafted malicious image, they can cause the iSulad daemon to copy sensitive host directories into an anonymous volume when creating a container, which the container can then read. Severity: 8.6 | HIGH Visit the link for m...",
-   "timestamp": 1794457037,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-111433"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "a1cf91ebed08044d",
-   "title": "CVE-2026-122044 - Philips Hue Bridge Pro Protection Mechanism Failure Authentication Bypass Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-122044",
-   "summary": "CVE ID : CVE-2026-122044 Published : Nov. 12, 2026, 3:17 a.m. | 4 hours, 8 minutes ago Description : Philips Hue Bridge Pro Protection Mechanism Failure Authentication Bypass Vulnerability. This vulnerability allows network-adjacent attackers to bypass authentication on affected installations of Philips Hue Bridge Pro. Authentication is not required to exploit this vulnerability. The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from the failure to apply a protection mechanism. An attacker can leverage this vulnerability to bypass aut...",
-   "timestamp": 1794453431,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-122044"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "ab01f3d4ba2b3f82",
-   "title": "CVE-2026-118632 - Philips Hue Bridge Pro SQL Injection Remote Code Execution Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-118632",
-   "summary": "CVE ID : CVE-2026-118632 Published : Nov. 12, 2026, 3:17 a.m. | 4 hours, 8 minutes ago Description : Philips Hue Bridge Pro SQL Injection Remote Code Execution Vulnerability. This vulnerability allows network-adjacent attackers to execute arbitrary code on affected installations of Philips Hue Bridge Pro. Although authentication is required to exploit this vulnerability, the existing authentication mechanism can be bypassed. The specific flaw exists within the HTTP service, which listens on TCP port 443 by default. The issue results from the lack of proper validation of a user-supplied string...",
-   "timestamp": 1794453430,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-118632"
-   ],
-   "tags": [
-    "rce"
-   ],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "6e9a2f1b39a4c5b5",
-   "title": "CVE-2026-126785 - rmalright TR-VISION HOME IOCTL WFanManager.sys sub_11504 default permission",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126785",
-   "summary": "CVE ID : CVE-2026-126785 Published : Nov. 12, 2026, 1:17 a.m. | 6 hours, 8 minutes ago Description : A vulnerability has been found in rmalright TR-VISION HOME 2.0.5. Impacted is the function sub_11504 in the library WFanManager.sys of the component IOCTL Handler. Such manipulation leads to incorrect default permissions. The attack must be carried out locally. The vendor was contacted early about this disclosure but did not respond in any way. Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794446231,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126785"
-   ],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "kev": false
-  },
-  {
-   "id": "7581aa310438a1fa",
-   "title": "Chrome for Android Update",
-   "link": "http://chromereleases.googleblog.com/2026/11/chrome-for-android-update_02063106877.html",
-   "summary": "Hi, everyone! We've just released Chrome 157 (157.0.8103.78) for Android. It'll become available on Google Play over the next few days. This release includes stability and performance improvements. You can see a full list of the changes in the Git log . If you find a new issue, please let us know by filing a bug . Android releases contain the same security fixes as their corresponding Desktop releases (Windows & Mac: 157.0.8103.78/.79 Linux: 157.0.8103.78) unless otherwise noted. Harry Souders Google Chrome",
-   "timestamp": 1794439800,
-   "source": "Chrome Releases",
-   "vendor": "Google",
-   "category": "Vendor",
-   "severity": "info",
-   "cvss": null,
-   "cves": [],
-   "tags": [],
-   "first_seen": 1794469327.9549968,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "25f209214d8ca11c",
-   "title": "Long Term Support Channel Update for ChromeOS",
-   "link": "http://chromereleases.googleblog.com/2026/11/long-term-support-channel-update-for.html",
-   "summary": "A new LTS-150 version 150.0.7871.289 (Platform Version: 16700.70.0), is being rolled out for most ChromeOS devices. This version includes selected security fixes including: 579818899 High CVE-2026-126901 Use after free in PDF 577260644 High CVE-2026-126856 Incomplete cleanup in Cache 567611698 High CVE-2026-126887 Use after free in Animation 576169244 High CVE-2026-121182 Use after free in DOM 563340397 High CVE-2026-126859 Link following in FileSystem 574762568 High CVE-2026-121213 Uninitialized resource in Images 576203565 High CVE-2026-119267 Use after free in DOM 576736463 Critical CVE-202...",
-   "timestamp": 1794438391,
-   "source": "Chrome Releases",
-   "vendor": "Google",
-   "category": "Vendor",
-   "severity": "info",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-106269",
-    "CVE-2026-110167",
-    "CVE-2026-110170",
-    "CVE-2026-110917",
-    "CVE-2026-113012",
-    "CVE-2026-113020",
-    "CVE-2026-113040",
-    "CVE-2026-113095",
-    "CVE-2026-113154",
-    "CVE-2026-113161",
-    "CVE-2026-113303",
-    "CVE-2026-113309",
-    "CVE-2026-113310",
-    "CVE-2026-113336",
-    "CVE-2026-118304",
-    "CVE-2026-118306",
-    "CVE-2026-118307",
-    "CVE-2026-118308",
-    "CVE-2026-118311",
-    "CVE-2026-118315",
-    "CVE-2026-118317",
-    "CVE-2026-118318",
-    "CVE-2026-118331",
-    "CVE-2026-118332",
-    "CVE-2026-118334",
-    "CVE-2026-118337",
-    "CVE-2026-118339",
-    "CVE-2026-118341",
-    "CVE-2026-118342",
-    "CVE-2026-118343",
-    "CVE-2026-118344",
-    "CVE-2026-118346",
-    "CVE-2026-118347",
-    "CVE-2026-118349",
-    "CVE-2026-118353",
-    "CVE-2026-118356",
-    "CVE-2026-118357",
-    "CVE-2026-118358",
-    "CVE-2026-119260",
-    "CVE-2026-119265",
-    "CVE-2026-119266",
-    "CVE-2026-119267",
-    "CVE-2026-119270",
-    "CVE-2026-121061",
-    "CVE-2026-121076",
-    "CVE-2026-121119",
-    "CVE-2026-121182",
-    "CVE-2026-121211",
-    "CVE-2026-121213",
-    "CVE-2026-126856",
-    "CVE-2026-126859",
-    "CVE-2026-126863",
-    "CVE-2026-126869",
-    "CVE-2026-126879",
-    "CVE-2026-126887",
-    "CVE-2026-126901",
-    "CVE-2026-76024",
-    "CVE-2026-76029",
-    "CVE-2026-76031",
-    "CVE-2026-87480",
-    "CVE-2026-87651",
-    "CVE-2026-91718"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "c69f2a9d04fabb4d",
-   "title": "CVE-2026-67548 - taOS: Non-Admin Users Can Access System Settings and Update Actions",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67548",
-   "summary": "CVE ID : CVE-2026-67548 Published : Nov. 11, 2026, 10:17 p.m. | 9 hours, 7 minutes ago Description : taOS is a self-hosted AI agent OS. Prior to version 1.0.0-beta.25, tinyagentos (taOS) registers all system settings routes under a single APIRouter() instance created with no admin authorization dependency. Any authenticated user—including non-admin invited users whose is_admin flag is explicitly False—can read the full system configuration, overwrite it, modify platform settings, trigger a git pull + dependency reinstall + service restart, and switch the tracked update branch. Successful explo...",
-   "timestamp": 1794435449,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-67548"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "2a8c6fd982bf3251",
-   "title": "CVE-2026-67547 - taOS: Authenticated Non-Admin Host Code Execution via Skill Runtime",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67547",
-   "summary": "CVE ID : CVE-2026-67547 Published : Nov. 11, 2026, 10:17 p.m. | 9 hours, 7 minutes ago Description : taOS is a self-hosted AI agent OS. Prior to version 1.0.0-beta.23, the POST /api/skill-exec/{skill_id}/call endpoint in taOS executes built-in skills — including the code_exec skill which runs arbitrary Python via subprocess.run([\"python3\", \"-c\", code]) — without performing any admin role check, skill ownership check, or agent assignment verification. Any authenticated non-admin user can supply attacker-controlled Python code in the request body and have it executed as the taOS backend process...",
-   "timestamp": 1794435449,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-67547"
-   ],
-   "tags": [
-    "rce",
-    "priv-esc"
-   ],
-   "first_seen": 1794443718.6272082,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "c671e5ea06e8f941",
-   "title": "CVE-2026-67546 - Heym: Command execution via POST /api/mcp/fetch-tools stdio transport: supplied command is spawned before MCP validation",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67546",
-   "summary": "CVE ID : CVE-2026-67546 Published : Nov. 11, 2026, 10:17 p.m. | 9 hours, 7 minutes ago Description : Heym builds and runs agentic systems and business-process automations on self-hosted infrastructure. Prior to version 0.0.75, the same POST /api/mcp/fetch-tools endpoint (any authenticated user, lowest role) also accepts the stdio transport, which spawns the attacker-supplied command with attacker-supplied args and an environment merged over os.environ. The process executes on the shared backend host before MCP protocol validation fails — so side effects fire regardless of whether the command s...",
-   "timestamp": 1794435449,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-67546"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "5f466db18eecf698",
-   "title": "CVE-2026-67544 - Heym: Playwright Custom Code Backend RCE via `playwrightCode` Field",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67544",
-   "summary": "CVE ID : CVE-2026-67544 Published : Nov. 11, 2026, 10:17 p.m. | 9 hours, 7 minutes ago Description : Heym builds and runs agentic systems and business-process automations on self-hosted infrastructure. Prior to version 0.0.71, Heym's workflow engine accepts an arbitrary Python code string in the playwrightCode field of a Playwright node. This string is written to a temporary .py file and executed directly by the backend process via subprocess.Popen([sys.executable, script_path]) with no sandboxing, AST validation, or role gate. Any authenticated user — including a freshly registered account —...",
-   "timestamp": 1794435449,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-67544"
-   ],
-   "tags": [
-    "rce"
-   ],
-   "first_seen": 1794443718.6272082,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "63b1d27b16552ce9",
-   "title": "CVE-2026-67543 - Heym Unsandboxed skill code execution: skills run via a local backend subprocess without the Docker isolation that Python tools mandate",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67543",
-   "summary": "CVE ID : CVE-2026-67543 Published : Nov. 11, 2026, 10:17 p.m. | 9 hours, 7 minutes ago Description : Heym builds and runs agentic systems and business-process automations on self-hosted infrastructure. Prior to version 0.0.70, heym hardens one untrusted-code path but not its sibling. The Python tool executor (python_tool_executor.py) treats user code as untrusted and mandates a Docker sandbox (no network, read-only fs, non-root, no docker socket), failing closed. The skill executor (skill_python_executor.py) runs skill Python via a local backend subprocess with no Docker isolation — only a 512...",
-   "timestamp": 1794435448,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-67543"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "dbb5eb8d93d2296f",
-   "title": "CVE-2026-67541 - Heym: Missing role gate in team-member management lets any member add/remove members, exposing team-shared credentials",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67541",
-   "summary": "CVE ID : CVE-2026-67541 Published : Nov. 11, 2026, 10:17 p.m. | 9 hours, 7 minutes ago Description : Heym builds and runs agentic systems and business-process automations on self-hosted infrastructure. Prior to version 0.0.70, team-member management (add / remove / update) is gated only on team membership, not on the team creator/admin role — and TeamMember has no role column. Any non-creator member can seat an attacker account into the team; because credential team-shares are scoped only by TeamMember.user_id, the newly-added attacker can then decrypt every credential shared into that team (p...",
-   "timestamp": 1794435448,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-67541"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "c76961236216d2ef",
-   "title": "CVE-2026-67449 - Portabase: Unauthenticated path traversal in TUS webhook overwrites AES-256-GCM master key",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-67449",
-   "summary": "CVE ID : CVE-2026-67449 Published : Nov. 11, 2026, 10:17 p.m. | 9 hours, 7 minutes ago Description : Portabase is a database backup and restore tool for PostgreSQL, MySQL, MsSQL, MariaDB, Firebird SQL, SQLite, MongoDB, Redis, Files and Docker Volume. Prior to version 1.21.2, a path traversal in the TUS upload webhook handler (app/api/tus/hooks/route.ts) allowed an unauthenticated attacker to overwrite arbitrary files under the private data directory, including /data/private/keys/master_key.bin (the AES-256-GCM master key). This issue has been patched in version 1.21.2. Severity: 9.8 | CRITICAL...",
-   "timestamp": 1794435448,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-67449"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "epss": null,
-   "kev": false
-  },
-  {
-   "id": "57ce8132ec30094b",
-   "title": "CVE-2026-65952 - OS Command Injection in Lenovo XClarity OneCLI 5.5.0 Linux",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-65952",
-   "summary": "CVE ID : CVE-2026-65952 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : Improper neutralization of special elements used in an OS command in the remote SSH operation functionality of Lenovo XClarity Essentials OneCLI 5.5.0 for Linux could allow an attacker to execute arbitrary OS commands with the privileges of the configured SSH account on a managed server by supplying a specially crafted remote path. Severity: 8.5 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435447,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-65952"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "c4c360e7bd7e9289",
-   "title": "CVE-2026-65949 - Lenovo XClarity Integrator for WAC: Gateway-Administrator Remote Command Execution",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-65949",
-   "summary": "CVE ID : CVE-2026-65949 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : Improper neutralization of special elements used in an OS command in Lenovo XClarity Integrator for Microsoft Windows Admin Center 5.1.1 and 5.2.0 allows an authenticated remote attacker to execute arbitrary PowerShell commands by submitting a crafted hostname. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435447,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-65949"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "c918438cb14ffe3e",
-   "title": "CVE-2026-126263 - Fortinet FortiMail SQL Injection Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126263",
-   "summary": "CVE ID : CVE-2026-126263 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiMail 8.0.0 through 8.0.1, FortiMail 7.6.0 through 7.6.4, FortiMail 7.4.0 through 7.4.6 may allow an authenticated attacker to execute unauthorized code or commands via specifically crafted requests. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435446,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126263"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "2bea4c5229a23898",
-   "title": "CVE-2026-126262 - Fortinet FortiAnalyzer and FortiManager SQL Injection Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126262",
-   "summary": "CVE ID : CVE-2026-126262 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiManager 8.0.0, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12 may allow an unauthenticated attacker who has access to the oftp port to execute code or command on the system via craf...",
-   "timestamp": 1794435446,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126262"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "684efcd149f60296",
-   "title": "CVE-2026-126259 - Fortinet FortiOS Missing Authentication for Critical Function Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126259",
-   "summary": "CVE ID : CVE-2026-126259 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A missing authentication for critical function vulnerability in Fortinet FortiOS 8.0.0, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13 may allow an unauthenticated attacker with HA FGSP + standalone-config-sync, or autoscale to execute command as super admin via crafted HA packets. Severity: 9.8 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435446,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126259"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "f82d23bf9bf6aa3c",
-   "title": "CVE-2026-126257 - Fortinet FortiAuthenticator Hard-Coded Password Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126257",
-   "summary": "CVE ID : CVE-2026-126257 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A use of hard-coded password vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticated attacker to bypass credential validation in certain circumstances outside of the attacker's control and gain unauthorized access. Severity: 9.0 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435445,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126257"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "f2730da1e2813ce7",
-   "title": "CVE-2026-126254 - Fortinet FortiOS Numeric Truncation Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126254",
-   "summary": "CVE ID : CVE-2026-126254 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A numeric truncation error vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13 may allow a configured ibgp neighbor to send malicious/malformed attributes to all connected routers via a specially crafted request Severity: 9.6 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435445,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126254"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "4b24e49e249ee0f9",
-   "title": "CVE-2026-126253 - Fortinet FortiOS Authentication Bypass Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126253",
-   "summary": "CVE ID : CVE-2026-126253 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A authentication bypass by primary weakness vulnerability in Fortinet FortiOS 8.0.0 through 8.0.1, FortiOS 7.6.0 through 7.6.7, FortiOS 7.4.0 through 7.4.12, FortiOS 7.2.0 through 7.2.13 may allow an unauthenticated attacker to broadcast LSA via specially crafted request Severity: 9.3 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435445,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126253"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "31e7d2d6722c39ea",
-   "title": "CVE-2026-126252 - Fortinet FortiAuthenticator SQL Injection Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126252",
-   "summary": "CVE ID : CVE-2026-126252 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an authenticated attacker to execute unauthorized code or commands via http requests Severity: 8.3 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435445,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126252"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "3d6c970cfbbab887",
-   "title": "CVE-2026-126251 - Fortinet FortiAuthenticator Authentication Bypass Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126251",
-   "summary": "CVE ID : CVE-2026-126251 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A incorrect authorization vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an attacker to bypass authentication and gain unauthorized access. Severity: 9.1 | CRITICAL Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435445,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126251"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "6554f7ef84a0f6be",
-   "title": "CVE-2026-126250 - Fortinet FortiAuthenticator Improper Authorization Denial of Service Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126250",
-   "summary": "CVE ID : CVE-2026-126250 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A incorrect authorization vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticated attacker to cause a denial of service via HTTP requests. Severity: 8.2 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435444,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126250"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "03317d12ee95e76c",
-   "title": "CVE-2026-126245 - Fortinet FortiAuthenticator Out-of-Bounds Write Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126245",
-   "summary": "CVE ID : CVE-2026-126245 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A out-of-bounds write vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticated attacker to execute unauthorized code or commands via http requests, should the attacker be able to defeat ASLR protections. Severity: 8.1 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435444,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126245"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "0c5611bd9312a719",
-   "title": "CVE-2026-126241 - Fortinet FortiAuthenticator SQL Injection Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126241",
-   "summary": "CVE ID : CVE-2026-126241 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A improper neutralization of special elements used in an sql command ('sql injection') vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an authenticated attacker to execute unauthorized SQL commands on the underlying database. Severity: 8.8 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435443,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126241"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "51fcfcb3622a01f7",
-   "title": "CVE-2026-126240 - Fortinet FortiAuthenticator LDAP Injection Authentication Bypass",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126240",
-   "summary": "CVE ID : CVE-2026-126240 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A improper neutralization of special elements used in an ldap query ('ldap injection') vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an authenticated attacker to bypass authentication. Successful exploitation requires either a malicious/compromised upstream IdP, or an IdP configuration that allows the user to control the NameID (or the SAML attribute used as the username). Severity: 8.2 | HIGH Visit the link for more detail...",
-   "timestamp": 1794435443,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126240"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "a802e81ad36d7d43",
-   "title": "CVE-2026-126238 - Fortinet FortiAuthenticator Incorrect Authorization Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126238",
-   "summary": "CVE ID : CVE-2026-126238 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A incorrect authorization vulnerability in Fortinet FortiAuthenticator 8.0.0 through 8.0.3, FortiAuthenticator 6.6.0 through 6.6.10 may allow an unauthenticated attacker to bypass authorization checks and gain unauthorized access to restricted functionality. Severity: 8.6 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435443,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126238"
-   ],
-   "tags": [
-    "auth-bypass"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "a9fd08725d45f976",
-   "title": "CVE-2026-126229 - Fortinet FortiAnalyzer and FortiManager Authorization Bypass Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126229",
-   "summary": "CVE ID : CVE-2026-126229 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 17 minutes ago Description : A authorization bypass through user-controlled key vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2 all versions, FortiAnalyzer Cloud 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2 all versions, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2 all versions,...",
-   "timestamp": 1794435441,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126229"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "82480078ba158a98",
-   "title": "CVE-2026-126218 - Fortinet FortiManager Authorization Bypass Privilege Escalation",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126218",
-   "summary": "CVE ID : CVE-2026-126218 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 18 minutes ago Description : A authorization bypass through user-controlled key vulnerability in Fortinet FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11 may allow a remote authenticated attacker with admin permission to elevate their privileges to root via crafted HTTP requests. Severity: 8.2 | HIGH Visit the link for more details, such as CVSS details, affected products, timeline, and more...",
-   "timestamp": 1794435439,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126218"
-   ],
-   "tags": [
-    "priv-esc"
-   ],
-   "first_seen": 1794443718.6272082,
-   "kev": false
-  },
-  {
-   "id": "4f1b412db7553256",
-   "title": "CVE-2026-126217 - Fortinet FortiAnalyzer and FortiManager Improper Authorization Vulnerability",
-   "link": "https://cvefeed.io/vuln/detail/CVE-2026-126217",
-   "summary": "CVE ID : CVE-2026-126217 Published : Nov. 11, 2026, 10:17 p.m. | 2 hours, 18 minutes ago Description : A incorrect authorization vulnerability in Fortinet FortiAnalyzer 8.0.0 through 8.0.1, FortiAnalyzer 7.6.0 through 7.6.7, FortiAnalyzer 7.4.0 through 7.4.11, FortiAnalyzer 7.2.0 through 7.2.12, FortiAnalyzer Cloud 8.0.0 through 8.0.1, FortiAnalyzer Cloud 7.6.0 through 7.6.7, FortiAnalyzer Cloud 7.4.1 through 7.4.11, FortiAnalyzer Cloud 7.2.1 through 7.2.12, FortiManager 8.0.0 through 8.0.1, FortiManager 7.6.0 through 7.6.7, FortiManager 7.4.0 through 7.4.11, FortiManager 7.2.0 through 7.2.12,...",
-   "timestamp": 1794435439,
-   "source": "CVE Feed.io (High+)",
-   "vendor": "CVEFeed.io",
-   "category": "CVE",
-   "severity": "high",
-   "cvss": null,
-   "cves": [
-    "CVE-2026-126217"
-   ],
-   "tags": [],
-   "first_seen": 1794443718.6272082,
-   "kev": false
   }
  ]
 }
